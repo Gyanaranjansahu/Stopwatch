@@ -20,7 +20,7 @@ function first(){
                     hour++;
                 }
                  displaying();
-        },1)
+        },1000)
     
 }
 }
